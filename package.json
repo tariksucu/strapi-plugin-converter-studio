@@ -1,0 +1,101 @@
+{
+  "name": "strapi-plugin-converter-studio",
+  "version": "1.0.0",
+  "description": "Convert HEIC and RAW photos to JPG, videos to MP4, documents to PDF and audio to MP3 as they are uploaded to Strapi, with Converter Studio.",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v5",
+    "plugin",
+    "upload",
+    "media-library",
+    "heic",
+    "heic-to-jpg",
+    "raw",
+    "video",
+    "mp4",
+    "pdf",
+    "file-conversion",
+    "converter-studio"
+  ],
+  "homepage": "https://converter.studio/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tariksucu/strapi-plugin-converter-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tariksucu/strapi-plugin-converter-studio/issues",
+    "email": "support@converter.studio"
+  },
+  "license": "MIT",
+  "author": "Converter Studio <support@converter.studio> (https://converter.studio)",
+  "type": "commonjs",
+  "exports": {
+    "./package.json": "./package.json",
+    "./strapi-admin": {
+      "types": "./dist/admin/src/index.d.ts",
+      "source": "./admin/src/index.ts",
+      "import": "./dist/admin/index.mjs",
+      "require": "./dist/admin/index.js",
+      "default": "./dist/admin/index.js"
+    },
+    "./strapi-server": {
+      "types": "./dist/server/src/index.d.ts",
+      "source": "./server/src/index.ts",
+      "import": "./dist/server/index.mjs",
+      "require": "./dist/server/index.js",
+      "default": "./dist/server/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "strapi-plugin build",
+    "watch": "strapi-plugin watch",
+    "watch:link": "strapi-plugin watch:link",
+    "verify": "strapi-plugin verify",
+    "typecheck": "tsc -p server/tsconfig.json --noEmit && tsc -p admin/tsconfig.json --noEmit && tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm run verify"
+  },
+  "devDependencies": {
+    "@strapi/design-system": "^2.3.1",
+    "@strapi/icons": "^2.3.1",
+    "@strapi/sdk-plugin": "^6.1.1",
+    "@strapi/strapi": "^5.63.0",
+    "@strapi/utils": "^5.63.0",
+    "@types/node": "^22.19.0",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-intl": "^6.8.9",
+    "react-router-dom": "^6.30.6",
+    "styled-components": "^6.6.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1"
+  },
+  "peerDependencies": {
+    "@strapi/design-system": "^2.0.0-rc.0",
+    "@strapi/icons": "^2.0.0-rc.0",
+    "@strapi/strapi": "^5.0.0",
+    "@strapi/utils": "^5.0.0",
+    "react": "^17.0.0 || ^18.0.0",
+    "react-dom": "^17.0.0 || ^18.0.0",
+    "react-intl": "^6.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "strapi": {
+    "kind": "plugin",
+    "name": "converter-studio",
+    "displayName": "Converter Studio",
+    "description": "Converts uploads that browsers cannot show (HEIC and RAW photos, MOV and other videos) and, if you want, documents and audio, with Converter Studio."
+  }
+}

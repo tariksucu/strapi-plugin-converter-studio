@@ -1,0 +1,77 @@
+{
+  "kind": "collectionType",
+  "collectionName": "converter_studio_conversions",
+  "info": {
+    "singularName": "conversion",
+    "pluralName": "conversions",
+    "displayName": "Converter Studio conversion",
+    "description": "One file converted (or being converted) by Converter Studio."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "content-manager": {
+      "visible": false
+    },
+    "content-type-builder": {
+      "visible": false
+    }
+  },
+  "attributes": {
+    "state": {
+      "type": "enumeration",
+      "enum": ["queued", "converting", "waiting", "approval", "done", "failed", "canceled"],
+      "required": true,
+      "default": "queued"
+    },
+    "origin": {
+      "type": "enumeration",
+      "enum": ["upload", "library"],
+      "required": true,
+      "default": "library"
+    },
+    "rule": {
+      "type": "string"
+    },
+    "fromFormat": {
+      "type": "string"
+    },
+    "toFormat": {
+      "type": "string"
+    },
+    "fileId": {
+      "type": "integer"
+    },
+    "fileName": {
+      "type": "string"
+    },
+    "sourceHash": {
+      "type": "string"
+    },
+    "originalFileId": {
+      "type": "integer"
+    },
+    "conversionId": {
+      "type": "string"
+    },
+    "credits": {
+      "type": "integer"
+    },
+    "errorCode": {
+      "type": "string"
+    },
+    "sizeBefore": {
+      "type": "biginteger"
+    },
+    "sizeAfter": {
+      "type": "biginteger"
+    },
+    "nextCheckAt": {
+      "type": "datetime"
+    },
+    "finishedAt": {
+      "type": "datetime"
+    }
+  }
+}
