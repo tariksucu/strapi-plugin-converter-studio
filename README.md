@@ -51,7 +51,7 @@ frontend gets a JPG or an MP4.
 - Strapi 5 (tested on 5.31 and 5.63) and Node.js 20 or later.
 - A Converter Studio account and an API key: create one at
   [converter.studio → Account → API keys](https://converter.studio/account#api-keys). Free
-  accounts get 13 credits a day. A photo, a document or an audio file costs 1 credit; a video is
+  accounts get 25 credits a day. A photo, a document or an audio file costs 1 credit; a video is
   priced by its length and frame size. See [pricing](https://converter.studio/pricing).
 
 ## Installation
