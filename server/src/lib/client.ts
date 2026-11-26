@@ -11,7 +11,7 @@ import type { TargetFormat } from './formats';
  * download the result to disk. No dependencies: it uses the `fetch` of Node 20+.
  */
 
-export const PLUGIN_VERSION = '1.0.0';
+export const PLUGIN_VERSION = '1.0.1';
 /** Names this plugin on its API calls (Converter Studio's statistics of its connectors). */
 export const CLIENT_HEADER = { 'X-Converter-Studio-Client': `strapi/${PLUGIN_VERSION}` };
 export const DEFAULT_API_URL = 'https://converter.studio/api';

@@ -236,7 +236,7 @@ const SettingsPage = () => {
                   <Field.Root
                     hint={t(
                       'key.hint',
-                      'Create one on converter.studio → Account → API keys. Free accounts get 13 credits a day.',
+                      'Create one on converter.studio → Account → API keys. Free accounts get 25 credits a day.',
                     )}
                   >
                     <Field.Label>

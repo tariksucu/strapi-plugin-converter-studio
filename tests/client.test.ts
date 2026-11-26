@@ -121,7 +121,9 @@ describe('start', () => {
       maxCredits: 20,
     });
     expect(calls[0].headers.Authorization).toBe(`Bearer ${KEY}`);
-    expect(calls[0].headers['User-Agent']).toBe('ConverterStudio-Strapi/1.0.0 Strapi/5.63.0');
+    expect(calls[0].headers['User-Agent']).toBe(
+      `ConverterStudio-Strapi/${PLUGIN_VERSION} Strapi/5.63.0`,
+    );
     expect(calls[0].redirect).toBe('error');
     // The plugin names itself with its version (PLUGIN_VERSION, held to package.json's).
     expect(calls[0].headers['X-Converter-Studio-Client']).toBe(`strapi/${PLUGIN_VERSION}`);

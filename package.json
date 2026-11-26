@@ -1,6 +1,6 @@
 {
   "name": "strapi-plugin-converter-studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Convert HEIC and RAW photos to JPG, videos to MP4, documents to PDF and audio to MP3 as they are uploaded to Strapi, with Converter Studio.",
   "keywords": [
     "strapi",

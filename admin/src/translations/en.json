@@ -53,7 +53,7 @@
   "key.create": "Get an API key",
   "key.enter": "API key",
   "key.fromConfig": "The key {hint} is set in config/plugins (an environment variable). Change it there.",
-  "key.hint": "Create one on converter.studio → Account → API keys. Free accounts get 13 credits a day.",
+  "key.hint": "Create one on converter.studio → Account → API keys. Free accounts get 25 credits a day.",
   "key.none": "No key yet.",
   "key.privacy": "Files are sent to Converter Studio only to be converted: uploads are deleted once converted, results after 6 hours.",
   "key.privacyLink": "Privacy",
